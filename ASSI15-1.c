@@ -6,16 +6,16 @@ int main()
     int roll;
     float marks1, marks2, marks3;
     printf("Enter student name: ");
-    scanf(" %\n", name);
-    printf("Enter roll number: ");
+    scanf("%s", name);
+    printf("\nEnter roll number: ");
     scanf("%d", &roll);
-    printf("Enter course name: ");
-    scanf(" %\n", course);
-    printf("Enter marks in Subject 1: ");
+    printf("\nEnter course name: ");
+    scanf("%s", course);
+    printf("\nEnter marks in Subject 1: ");
     scanf("%f", &marks1);
-    printf("Enter marks in Subject 2: ");
+    printf("\nEnter marks in Subject 2: ");
     scanf("%f", &marks2);
-    printf("Enter marks in Subject 3: ");
+    printf("\nEnter marks in Subject 3: ");
     scanf("%f", &marks3);
     fp = fopen("notes.txt", "w");
     if (fp == NULL)
